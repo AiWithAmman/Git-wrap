@@ -8,7 +8,7 @@ No sign-in, no setup. Just a username.
 
 > Git Wrap is an unofficial fan project made for fun. It isn't made by, affiliated with or endorsed by GitHub.
 
-**Try it: [your-app.vercel.app](https://your-app.vercel.app)**
+**Try it: [git-wrap-two.vercel.app](https://git-wrap-two.vercel.app)**
 
 <p align="center">
   <img src="docs/screenshots/total.png" width="200" alt="Total contributions drawn in pixel squares, with a skyline of weekly activity">
@@ -53,9 +53,9 @@ Your personality comes from the shape of your year, not just its size.
 
 ## Sharing
 
-Every wrap has its own link, like `your-app.vercel.app/username`, so you can send someone straight to their year (or yours).
+Every wrap has its own link, like `git-wrap-two.vercel.app/username`, so you can send someone straight to their year (or yours).
 
-Git Wrap shows the current year, and keeps showing the previous one through January, while everyone's still sharing. To look back at another year, add it to the link: `your-app.vercel.app/username?year=2024`.
+Git Wrap shows the current year, and keeps showing the previous one through January, while everyone's still sharing. To look back at another year, add it to the link: `git-wrap-two.vercel.app/username?year=2024`.
 
 On the last slide you can:
 

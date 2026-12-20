@@ -8,8 +8,9 @@ export async function GET(req: Request, ctx: { params: Promise<{ username: strin
     const year = parseYear(new URL(req.url).searchParams.get("year"));
     return Response.json(await getWrap(username, year));
   } catch (e) {
+    // Only show messages we wrote ourselves; unexpected errors stay generic.
     const status = e instanceof WrapError ? e.status : 500;
-    const message = e instanceof Error ? e.message : "Something went wrong";
+    const message = e instanceof WrapError ? e.message : "Something went wrong";
     return Response.json({ error: message }, { status });
   }
 }
